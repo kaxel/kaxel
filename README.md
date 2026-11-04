@@ -1,4 +1,4 @@
-# Krister Axel — Support Engineer
+# Krister Axel — Data Professional & Support Engineer
 
 Two decades as a lead and founding engineer — shipping production web systems, migrating databases, owning architecture end to end. Right now I'm on the support front line, running Tier 1/2 escalations and hacking in to the ERP system. I can read the stack trace, open the database, and still explain the outcome to a frustrated customer in plain language.
 
